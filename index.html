@@ -3,119 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Treenipäiväkirja – tietosuojaseloste / Privacy policy</title>
+<title>Treenipäiväkirja</title>
 <style>
   body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #1d2421; background: #fafbfa; margin: 0; }
   main { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
-  h1 { font-size: 1.8rem; margin-bottom: .25rem; }
-  h2 { font-size: 1.25rem; margin-top: 2rem; border-bottom: 1px solid #d5ddd8; padding-bottom: .25rem; }
-  h3 { font-size: 1.05rem; margin-top: 1.4rem; }
-  .meta { color: #59645e; margin-top: 0; }
-  nav a { margin-right: 1rem; }
-  hr { border: 0; border-top: 2px solid #d5ddd8; margin: 3rem 0 1rem; }
-  code { background: #eef2ef; padding: 0 .25rem; border-radius: 3px; }
+  h1 { font-size: 1.9rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  .lead { color: #46514b; font-size: 1.1rem; }
+  .links a { display: inline-block; margin: .5rem 1rem .5rem 0; font-weight: 600; }
+  hr { border: 0; border-top: 2px solid #d5ddd8; margin: 2.5rem 0 1rem; }
   @media (prefers-color-scheme: dark) {
-    body { background: #121614; color: #e3e9e5; }
-    h2 { border-color: #33403a; } hr { border-color: #33403a; }
-    .meta { color: #a3ada7; } code { background: #222a26; } a { color: #8fd1b0; }
+    body { background: #121614; color: #e3e9e5; } .lead { color: #b5bfb9; } a { color: #8fd1b0; } hr { border-color: #33403a; }
   }
 </style>
 </head>
 <body>
 <main>
-<h1>Treenipäiväkirja – tietosuojaseloste</h1>
-<p class="meta">Päivitetty 18.12.2026 · Sovellus: Treenipäiväkirja (<code>fi.treenipaivakirja.app</code>)</p>
-<nav><a href="#fi">Suomeksi</a><a href="#en">In English</a></nav>
+<h1>Treenipäiväkirja</h1>
+<p class="lead">Android-sovellus kuntosalitreenien kirjaamiseen. Sovellus laskee progression automaattisesti ja säätää ohjelmaa kehityksesi mukaan.</p>
 
-<section id="fi">
-<h2>Lyhyesti</h2>
+<h2>Mitä sovellus tekee</h2>
 <ul>
-  <li>Sovelluksella ei ole omaa palvelinta eikä käyttäjätiliä. Kehittäjä ei saa, näe eikä tallenna treenejäsi tai muita tietojasi.</li>
-  <li>Treenisi tallentuvat puhelimeesi ja, jos otat sen käyttöön, <strong>omaan Google Driveesi</strong>.</li>
-  <li>Sovelluksessa ei ole mainoksia, analytiikkaa eikä seurantaa. Tietoja ei myydä eikä luovuteta kenellekään.</li>
-  <li>Tekoälyominaisuudet ovat vapaaehtoisia ja toimivat vain <strong>omalla Claude API -avaimellasi</strong>. Silloin valitut treenitiedot lähetetään suoraan Anthropicille.</li>
+  <li>Treeniohjelmat ja treenin aikainen kirjaus: liikkeet, painot, sarjat, toistot ja lepokello.</li>
+  <li>Automaattinen progressio: painot nousevat, kun sarjat menevät läpi, ja kevenevät tarvittaessa.</li>
+  <li>Kehityksen seuranta ja ennätykset, palautumiskysely ja viikon kuormitus.</li>
+  <li>Varmuuskopio ja synkronointi omaan Google Driveen (vain sovelluksen omat tiedostot, oikeus <code>drive.file</code>).</li>
+  <li>Vapaaehtoisesti: kellon treenit Health Connectista ja tekoälyanalyysi omalla Claude API -avaimella.</li>
 </ul>
+<p>Sovelluksella ei ole omaa palvelinta, mainoksia eikä seurantaa. Tietosi pysyvät puhelimessasi ja omassa Google Drivessasi.</p>
 
-<h2>Mitä tietoja käsitellään ja missä</h2>
-
-<h3>Puhelimeen tallennettavat tiedot</h3>
-<p>Treeniohjelmat, tehdyt treenit (liikkeet, painot, toistot, sarjat, muistiinpanot), kehitys- ja ennätystiedot, palautumiskyselyn vastaukset, tekoälyanalyysit, asetukset sekä valitsemasi otsikkokuva. Tiedot ovat sovelluksen omassa tallennustilassa puhelimessa. Otsikkokuva kopioidaan vain puhelimeen eikä sitä synkronoida minnekään.</p>
-<p>Jos Androidin varmuuskopiointi on puhelimessasi päällä, Android voi varmuuskopioida sovelluksen tiedot Google-tilillesi Googlen omien käytäntöjen mukaisesti.</p>
-
-<h3>Google Drive (vapaaehtoinen)</h3>
-<p>Kun kirjaudut Google-tililläsi, sovellus tallentaa treenitietosi Driveesi kansioon <em>Treenipäiväkirja</em> (tiedostot <code>treenipaivakirja.json</code> ja <code>treenihistoria.csv</code>), jotta ne säilyvät ja ovat käytettävissä toisella laitteella. Sovellus käyttää rajattua oikeutta <code>drive.file</code>: se näkee vain itse luomansa tiedostot, ei muita Drive-tiedostojasi. Yhteys on suoraan puhelimesta Googleen.</p>
-<p>Google API -palveluista saatujen tietojen käyttö ja siirto muihin sovelluksiin noudattaa <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> -käytäntöä, mukaan lukien sen Limited Use -vaatimukset.</p>
-
-<h3>Health Connect (vapaaehtoinen)</h3>
-<p>Jos annat luvan, sovellus <strong>lukee</strong> Health Connectista liikuntasuorituksesi (laji, aika ja kesto) sekä niiden sykkeen ja matkan. Niistä lasketaan viikon kokonaiskuormitus yhdessä salitreenien kanssa. Sovellus ei kirjoita Health Connectiin mitään.</p>
-<p>Luetut tiedot tallennetaan puhelimeen ja, jos Drive on käytössä, omaan Driveesi. Jos käytät tekoälyn viikkoanalyysiä, mukana ovat treenin laji, kesto, matka, keskisyke ja raskausarvio. Health Connectin tietoja ei käytetä mainontaan, niitä ei myydä eikä luovuteta muille. Luvan voi perua milloin tahansa sovelluksen tai Health Connectin asetuksista.</p>
-
-<h3>Tekoälyominaisuudet ja Claude API -avain (vapaaehtoinen)</h3>
-<p>Tekoälyominaisuudet (ohjelman luonti ja viikkoanalyysi) toimivat vain, jos lisäät asetuksiin oman Anthropicin Claude API -avaimesi. Avain tallennetaan puhelimeen salattuna Androidin Keystore-avaimella, eikä sitä synkronoida Driveen tai minnekään muualle.</p>
-<p>Kun käynnistät tekoälyominaisuuden, puhelin lähettää tarvittavat tiedot suoraan Anthropicin rajapintaan avaimellasi:</p>
-<ul>
-  <li><strong>Ohjelman luonti:</strong> toiveesi (tavoite, kokemus, treenipäivät, kesto, välineet, kirjoittamasi rajoitteet ja lisätoiveet) sekä tarvittaessa treenihistoriasi.</li>
-  <li><strong>Viikkoanalyysi:</strong> edellisen viikon treenit, ohjelma, palautumistiedot sekä edellä kuvatut Health Connect -tiedot.</li>
-</ul>
-<p>Anthropic käsittelee tiedot omien ehtojensa ja <a href="https://www.anthropic.com/legal/privacy">tietosuojakäytäntönsä</a> mukaisesti. Älä kirjoita vapaatekstikenttiin tietoja, joita et halua lähettää.</p>
-
-<h3>Muut toiminnot</h3>
-<ul>
-  <li><strong>Päivitystarkistus:</strong> kun painat "Tarkista päivitys", sovellus hakee uusimman version tiedot GitHubista. GitHub näkee tällöin pyynnön tavalliseen tapaan (esim. IP-osoite).</li>
-  <li><strong>Musiikkipalkki:</strong> soivan kappaleen nimi luetaan Spotifyn julkisesta laitelähetyksestä, jos olet ottanut sen Spotifyssa käyttöön. Tietoa näytetään vain ruudulla eikä tallenneta.</li>
-  <li><strong>Ilmoitukset ja hälytykset:</strong> käytetään vain lepokellon lähtölaskentaan ja levon päättymisen merkkiin.</li>
-</ul>
-
-<h2>Tietojen poistaminen ja oikeutesi</h2>
-<ul>
-  <li>Puhelimen tiedot poistuvat, kun poistat sovelluksen tai tyhjennät sen tiedot Androidin asetuksista.</li>
-  <li>Driven tiedot poistat poistamalla kansion <em>Treenipäiväkirja</em> Drivestasi. Sovelluksen Drive-oikeuden voit perua Google-tilisi asetuksista (Tietoturva › Kolmannen osapuolen sovellukset).</li>
-  <li>Health Connect -luvat voit perua Health Connectin tai sovelluksen asetuksista.</li>
-  <li>Claude-avaimen voit poistaa sovelluksen asetuksista.</li>
-</ul>
-<p>Koska kehittäjällä ei ole pääsyä tietoihisi, hallitset ne itse edellä kuvatuilla tavoilla.</p>
-
-<h2>Lapset</h2>
-<p>Sovellusta ei ole suunnattu alle 13-vuotiaille.</p>
-
-<h2>Muutokset ja yhteystiedot</h2>
-<p>Jos tietojenkäsittely muuttuu, tämä seloste päivitetään ja päivityspäivä muutetaan. Kysymykset: <a href="https://github.com/rustinki/treenipaivakirja-tietosuoja/issues">github.com/rustinki/treenipaivakirja-tietosuoja/issues</a> tai Google Play -kaupan sivulla oleva kehittäjän sähköpostiosoite.</p>
-</section>
+<p class="links"><a href="privacy.html">Tietosuojaseloste</a><a href="privacy.html#en">Privacy policy (English)</a></p>
 
 <hr>
-
-<section id="en" lang="en">
-<h1>Treenipäiväkirja – Privacy policy</h1>
-<p class="meta">Updated 18 December 2026 · App: Treenipäiväkirja (<code>fi.treenipaivakirja.app</code>)</p>
-
-<h2>Summary</h2>
-<ul>
-  <li>The app has no server of its own and no user accounts. The developer does not receive, see or store your workouts or any other data.</li>
-  <li>Your workouts are stored on your phone and, if you enable it, in <strong>your own Google Drive</strong>.</li>
-  <li>No ads, no analytics, no tracking. Data is never sold or shared.</li>
-  <li>AI features are optional and only work with <strong>your own Claude API key</strong>; when used, the relevant workout data is sent directly to Anthropic.</li>
-</ul>
-
-<h2>What data is processed and where</h2>
-<h3>On your phone</h3>
-<p>Programs, logged workouts (exercises, weights, reps, sets, notes), progress and records, recovery check-in answers, AI analyses, settings and the header photo you pick. Stored in the app's private storage; the photo is never synced. If Android backup is enabled on your phone, Android may back up app data to your Google account under Google's own policies.</p>
-<h3>Google Drive (optional)</h3>
-<p>After you sign in, the app saves your training data to the folder <em>Treenipäiväkirja</em> in your Drive (<code>treenipaivakirja.json</code>, <code>treenihistoria.csv</code>). It uses the limited <code>drive.file</code> scope, so it can only access files it created. The app's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
-<h3>Health Connect (optional)</h3>
-<p>With your permission the app <strong>reads</strong> exercise sessions (type, time, duration), heart rate and distance to calculate your weekly training load. It writes nothing to Health Connect. This data is stored on your phone and, if enabled, in your Drive; the weekly AI analysis includes type, duration, distance, average heart rate and an effort estimate. Health Connect data is not used for advertising, sold or shared. You can revoke permission at any time.</p>
-<h3>AI features and your Claude API key (optional)</h3>
-<p>Your Anthropic API key is stored on the phone, encrypted with an Android Keystore key, and never synced. When you start program generation or the weekly analysis, the phone sends your inputs (goals, experience, schedule, equipment, limitations and notes you type, and, where needed, your training history, recovery and Health Connect data) directly to Anthropic's API using your key. Anthropic processes it under its own <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>.</p>
-<h3>Other</h3>
-<p>The manual update check fetches release information from GitHub. The music bar reads the current track from Spotify's public device broadcast if you enabled it; it is shown only, never stored. Notifications and alarms are used only for the rest timer.</p>
-
-<h2>Deleting data</h2>
-<p>Uninstall the app or clear its data to remove on-device data. Delete the <em>Treenipäiväkirja</em> folder in Google Drive and revoke the app's access in your Google Account settings. Revoke Health Connect permissions in Health Connect. Remove the Claude key in the app's settings.</p>
-
-<h2>Children</h2>
-<p>The app is not directed at children under 13.</p>
-
-<h2>Changes and contact</h2>
-<p>This policy will be updated if data handling changes. Contact: <a href="https://github.com/rustinki/treenipaivakirja-tietosuoja/issues">github.com/rustinki/treenipaivakirja-tietosuoja/issues</a> or the developer email on the Google Play listing.</p>
+<section lang="en">
+<h2>Treenipäiväkirja (Training log)</h2>
+<p>An Android app for logging gym workouts. It calculates progression automatically and adjusts your program as you progress. Data is stored on your phone and, optionally, in your own Google Drive using the limited <code>drive.file</code> scope. No ads, no tracking, no developer server. See the <a href="privacy.html#en">privacy policy</a>.</p>
 </section>
 </main>
 </body>
